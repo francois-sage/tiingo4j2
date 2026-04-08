@@ -1,7 +1,7 @@
 package top.cptl.tiingo4j.abstracts;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.JacksonException;
+import tools.jackson.databind.ObjectMapper;
 import top.cptl.tiingo4j.exceptions.ApiException;
 import top.cptl.tiingo4j.exceptions.InvalidApiKeyException;
 import top.cptl.tiingo4j.exceptions.InvalidTickerException;
@@ -66,7 +66,7 @@ public abstract class AbstractApi {
 
             return new ApiException(new Exception(body));
 
-        } catch (JsonProcessingException ex) {
+        } catch (JacksonException ex) {
             return new ApiException(ex);
         }
     }

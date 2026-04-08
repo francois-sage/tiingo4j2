@@ -1,0 +1,30 @@
+package top.cptl.tingo4j2.stock;
+
+public enum PriceSort {
+    DATE,
+    DATE_DESC,
+    OPEN,
+    OPEN_DESC,
+    HIGH,
+    HIGH_DESC,
+    LOW,
+    LOW_DESC,
+    CLOSE,
+    CLOSE_DESC,
+    VOLUME,
+    VOLUME_DESC,
+    ADJ_OPEN,
+    ADJ_OPEN_DESC,
+    ADJ_HIGH,
+    ADJ_HIGH_DESC,
+    ADJ_LOW,
+    ADJ_LOW_DESC,
+    ADJ_CLOSE,
+    ADJ_CLOSE_DESC,
+    ADJ_VOLUME,
+    ADJ_VOLUME_DESC,
+    DIVIDEND,
+    DIVIDEND_DESC,
+    SPLIT,
+    SPLIT_DESC
+}
